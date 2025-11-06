@@ -123,8 +123,8 @@ Make sure you have the following installed on your system:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/Dev07-Harsh/scaler-assignment.git
-cd scaler-assignment
+git clone https://github.com/mr-godara/Movie-Booking.git
+cd Movie-Booking
 ```
 
 ### Step 2: Backend Setup
@@ -255,6 +255,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-**Built by [Dev07-Harsh](https://github.com/Dev07-Harsh)**
+**Built by [mr-godara](https://github.com/mr-godara)**
 
-*Last updated: September 2025*
+*Last updated: November 2025*
